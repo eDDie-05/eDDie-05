@@ -72,20 +72,6 @@ Hands-on work includes CCTV/IP camera installation, configuration, networking, N
   </a>
 </p>
 
-## 🗺️ Engineering roadmaps
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/main/assets/terminal-section-divider.svg" alt="Animated section divider" width="100%" />
-</p>
-
-I'm developing my **Full-Stack Engineering** and **Machine Learning** skills through practical work and continued study.
-
-<p align="center">
-  <a href="https://roadmap.sh/roadmaps">
-    <img src="https://roadmap.sh/card/wide/6af8109286c748d1a225c4c2?variant=dark&roadmaps=full-stack%2Cmachine-learning" alt="Full-stack and machine learning roadmaps" width="100%" />
-  </a>
-</p>
-
 ## 🧰 Technology stack & tools
 
 <p align="center">
@@ -137,24 +123,6 @@ I connect software, data, AI, networking, surveillance, access control, and cent
 - **Tools and workflow:** Scikit-learn, PyTorch, TensorFlow, FastAPI, reproducible experiments, data/model pipelines, and API/deployment/monitoring concepts.
 
 These are learning areas and developing skills, demonstrated through projects and experiments.
-
-## 🚀 Featured software projects
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/main/assets/terminal-section-divider.svg" alt="Animated section divider" width="100%" />
-</p>
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [HRAS](https://github.com/eDDie-05/HRAS) | Front-end prototype for hospital registration and appointment workflows. | HTML, CSS |
-| [Student Management System](https://github.com/eDDie-05/Student-Management-System-stms-) | Menu-driven student record application. | C |
-| [Library Management System](https://github.com/eDDie-05/Libms) | Console application for books and issue/return status. | C |
-| [Text-to-Speech Converter](https://github.com/eDDie-05/Converter) | Converts text into spoken audio; requires an internet connection. | Python, gTTS |
-| [Movie Mania](https://github.com/eDDie-05/movie-database-app) | Movie and TV discovery interface; requires API configuration. | React, Vite |
-| [Stock Market Tracker](https://github.com/eDDie-05/Stock-Market-Tracker) | Desktop stock lookup and information tool; not financial advice. | Python, Tkinter |
-| [Rule-Based Chatbot](https://github.com/eDDie-05/AI-Chatbot) | Desktop chatbot with predefined responses, not an AI model. | Python, Tkinter |
-
-**More projects:** [Browse all my repositories](https://github.com/eDDie-05?tab=repositories).
 
 ## ⚡ GitHub profile & activity
 
