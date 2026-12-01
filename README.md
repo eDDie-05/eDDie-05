@@ -1,11 +1,11 @@
 <!-- Animated profile header -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/04f3f714290514c162ee398acd3baec20d2ba070/assets/terminal-profile-hero.svg" alt="Animated eDDie developer profile banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/main/assets/terminal-profile-hero.svg?v=software-only" alt="Animated eDDie developer profile banner" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/eDDie-05">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=Software+Developer;AI+%26+Machine+Learning+Engineer;Python+%7C+Data+%7C+Machine+Learning;Building+useful+software+and+AI+solutions;Always+learning.+Always+building." alt="Animated typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=Software;AI+%26+Machine+Learning+Engineer;Python+%7C+Data+%7C+Machine+Learning;Building+useful+software+and+AI+solutions;Always+learning.+Always+building." alt="Animated typing introduction" />
   </a>
 </p>
 
@@ -44,7 +44,7 @@
   <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/main/assets/terminal-section-divider.svg" alt="Animated section divider" width="100%" />
 </p>
 
-I'm **eDDie**, a software developer and security-systems professional from **Tanzania**. I build practical software and work with physical-security technology.
+I'm **eDDie**, a software and security-systems professional from **Tanzania**. I build practical software and work with physical-security technology.
 
 - **Focus:** Software, AI and machine learning, cybersecurity, and security systems.
 - **Security:** CCTV/IP surveillance, networking, access control, and Dahua DSS/VMS.
