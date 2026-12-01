@@ -12,7 +12,7 @@
 <circle cx="51" cy="43" r="6" fill="#22D3EE"/><circle cx="73" cy="43" r="6" fill="#22D3EE"/><circle cx="95" cy="43" r="6" fill="#22D3EE"/>
 <text x="120" y="48" fill="#22D3EE" font-family="monospace" font-size="13">eddie@workspace: ~/profile</text>
 <text x="74" y="128" fill="#22D3EE" font-family="monospace" font-size="17">$ whoami</text>
-<text x="74" y="190" fill="#F0FDF4" font-family="monospace" font-size="54" font-weight="700" letter-spacing="-2">eDDie_05</text>
+<text x="74" y="190" fill="#F0FDF4" font-family="monospace" font-size="54" font-weight="700" letter-spacing="-2">eDDie</text>
 <text x="76" y="226" fill="#22D3EE" font-family="monospace" font-size="19">SOFTWARE <tspan fill="#22D3EE">/</tspan> AI &amp; MACHINE LEARNING ENGINEER</text>
 <path d="M76 251H690" stroke="url(#line)" stroke-width="2"/>
 <text x="76" y="282" fill="#22D3EE" font-family="monospace" font-size="14">[ learn ]  [ build ]  [ experiment ]  [ ship ]</text>
