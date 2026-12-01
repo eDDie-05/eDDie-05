@@ -46,7 +46,7 @@
 
 I'm **eDDie**, a software developer and security-systems professional from **Tanzania**. I build practical software and work with physical-security technology.
 
-- **Focus:** Full-stack development, AI and machine learning, cybersecurity, and security systems.
+- **Focus:** Software, AI and machine learning, cybersecurity, and security systems.
 - **Security:** CCTV/IP surveillance, networking, access control, and Dahua DSS/VMS.
 - **Certification:** Dahua DSS/VMS professional certification; use the exact title and credential ID shown on the issued certificate.
 - **Learning:** Data science, deep learning, LLMs, AI agents, databases, automation, and clean code.
@@ -82,7 +82,7 @@ Hands-on work includes CCTV/IP camera installation, configuration, networking, N
   <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/main/assets/terminal-section-divider.svg" alt="Animated section divider" width="100%" />
 </p>
 
-- **Languages:** Python, C, C++, Java, JavaScript, SQL, HTML, and CSS.
+- **Languages:** Python, C, C++, PHP, Java, JavaScript, SQL, HTML, and CSS.
 - **Frameworks:** Django, React, Vite, Bootstrap, and Spring Boot (learning).
 - **Data:** PostgreSQL, SQLite, NumPy, Pandas, and Matplotlib.
 - **Tools:** Git/GitHub, Docker, Linux, VS Code, Jupyter, and Google Colab.
