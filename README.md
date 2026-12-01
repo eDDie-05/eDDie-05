@@ -1,6 +1,6 @@
 <!-- Animated profile header -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/c1761ec21e29df35fb95d01962297372f2452a82/assets/terminal-profile-hero.svg" alt="Animated eDDie developer profile banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/eDDie-05/eDDie-05/main/assets/terminal-profile-banner.svg" alt="Animated eDDie developer profile banner" width="100%" />
 </p>
 
 <p align="center">
